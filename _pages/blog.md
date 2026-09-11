@@ -16,7 +16,7 @@ pagination:
     after: 3 # The number of links after the current page
 ---
 
-<div class="post">
+<div class="post blog-page">
 
 {% assign blog_name_size = site.blog_name | size %}
 {% assign blog_description_size = site.blog_description | size %}
@@ -24,7 +24,12 @@ pagination:
 {% if blog_name_size > 0 or blog_description_size > 0 %}
 
   <div class="header-bar">
-    <h1>{{ site.blog_name }}</h1>
+    <h1>
+      {{ site.blog_name }}
+      <a href="{{ '/feed.xml' | relative_url }}" class="rss-link" title="Subscribe via RSS" aria-label="Subscribe via RSS">
+        <i class="fa-solid fa-square-rss"></i>
+      </a>
+    </h1>
     <h2>{{ site.blog_description }}</h2>
   </div>
   {% endif %}
