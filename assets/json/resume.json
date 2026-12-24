@@ -68,6 +68,12 @@
   ],
   "awards": [
     {
+      "title": "Outstanding Paper Award",
+      "date": "2026-12-01",
+      "awarder": "Korean Society for Internet Information (ICONI 2026)",
+      "summary": "Awarded Outstanding Paper Award for 'Don’t Let Your Agent Read Everything: Erasing an Agent’s Over-fetched Data'."
+    },
+    {
       "title": "1st Place (Grand Prize), Block-a-thon",
       "date": "2026-07-01",
       "awarder": "UBC Blockchain Summer Institute",
@@ -88,6 +94,12 @@
   ],
   "publications": [
     {
+      "name": "Don’t Let Your Agent Read Everything: Erasing an Agent’s Over-fetched Data",
+      "publisher": "The 18th International Conference on Internet (ICONI 2026), pp. 350–355 — Outstanding Paper Award",
+      "releaseDate": "2026-12-01",
+      "summary": "Authors: Junyeong Park, Namhyun Ko, Doyeong Gim, Junsik Kim, Joobeom Yun, Ki-Woong Park"
+    },
+    {
       "name": "An Active Anti-Tampering Framework for Defense Weapon Systems: A Case Study Based on Physical Theft and Reverse Engineering Scenarios",
       "publisher": "Journal of The Korea Institute of Information Security & Cryptology (KIISC), Vol. 36, No. 3, pp. 60–68",
       "releaseDate": "2026-07-01",
@@ -102,12 +114,6 @@
       "summary": "Authors: Junyeong Park, Sayeon Kim, Woohyun Jang, Yeon-Jae Kim, Shinwoo Shim, Olmi Lee, Ki-Woong Park"
     },
     {
-      "name": "Don’t Let Your Agent Read Everything: Erasing an Agent’s Over-fetched Data",
-      "publisher": "2026 International Conference on Metaverse Computing, Networking and Applications (MetaCom 2026, Submitted)",
-      "releaseDate": "2026-01-01",
-      "summary": "Authors: Junyeong Park, Namhyun Ko, Doyeong Gim, Junsik Kim, Jubeom Yun, Ki-Woong Park"
-    },
-    {
       "name": "One Score Is Not Enough: Measuring Semantic Integrity Signals for Agent Skills",
       "publisher": "The 8th IEEE International Conference on Trust, Privacy and Security in Intelligent Systems, and Applications (IEEE TPS, Submitted)",
       "releaseDate": "2026-01-01",
@@ -117,19 +123,19 @@
       "name": "Analysis of Data Over-Collection Threats in Agentic AI Environments",
       "publisher": "2026 Conference on Information Security and Cryptography (CISC-S '26) — Best Paper Award",
       "releaseDate": "2026-06-01",
-      "summary": "Authors: Junsik Kim, Namhyun Ko, Doyeong Gim, Junyeong Park, Jubeom Yun"
+      "summary": "Authors: Junsik Kim, Namhyun Ko, Doyeong Gim, Junyeong Park, Joobeom Yun"
     },
     {
       "name": "Hybrid Security Architecture Based on Virtually Abstracted Tools (VAT) for LLM Agent Data Loss Prevention",
       "publisher": "2026 Annual Conference of Korea Information Processing Society (ASK 2026), pp. 310–312",
       "releaseDate": "2026-05-01",
-      "summary": "Authors: Doyeong Gim, Junyeong Park, Junsik Kim, Namhyun Ko, Jubeom Yun"
+      "summary": "Authors: Doyeong Gim, Junyeong Park, Junsik Kim, Namhyun Ko, Joobeom Yun"
     },
     {
       "name": "Trends and Limitations of Sensitive Information Leakage Prevention Technologies in LLMs",
       "publisher": "2026 Spring Conference of Korean Society for Internet Information (KSII-S '26)",
       "releaseDate": "2026-04-01",
-      "summary": "Authors: Junyeong Park, Namhyun Ko, Junsik Kim, Doyeong Gim, Jubeom Yun"
+      "summary": "Authors: Junyeong Park, Namhyun Ko, Junsik Kim, Doyeong Gim, Joobeom Yun"
     },
     {
       "name": "MP FUSE: Metamorphic and Polymorphic Mutation Technique Based on Linux FUSE",

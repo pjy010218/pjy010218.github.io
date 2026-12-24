@@ -21,6 +21,10 @@ nav_order: 2
 
 <style>
   /* Highlight core/important papers (international conference and journal publications) */
+  [id="26ICONI"] .title,
+  [id="26ICONI"] .title *,
+  [id="26ICONI"] .periodical,
+  [id="26ICONI"] .periodical *,
   [id="26KIISC_AT"] .title,
   [id="26KIISC_AT"] .title *,
   [id="26KIISC_AT"] .periodical,
